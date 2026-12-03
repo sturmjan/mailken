@@ -1,14 +1,12 @@
-# Mailken
+# Mailken - AI Outlook Assistant
 
 **https://mailken.com**
-
-*AI Outlook Assistant*
 
 **English** · [Česky](#česky)
 
 AI add-in for **classic Outlook on Windows**: it summarizes e-mails, drafts replies, tracks what you are waiting for and checks a message before you send it. Currently **free for testing**, no license and no limits.
 
-**[⬇ Download the installer (Windows, 70 MB)](https://github.com/sturmjan/outlook-releases/releases/latest/download/AIOutlookAddin-Setup.exe)** · [All releases](https://github.com/sturmjan/outlook-releases/releases)
+**[⬇ Download the installer (Windows, 70 MB)](https://github.com/sturmjan/mailken/releases/latest/download/AIOutlookAddin-Setup.exe)** · [All releases](https://github.com/sturmjan/mailken/releases)
 
 > **Windows may show a warning when you run it.** The installer is not signed with a paid code-signing certificate yet, so SmartScreen may say "Windows protected your PC". This is expected. Click **More info**, then **Run anyway**. The SHA-256 checksum is in every release so you can verify the file before running it.
 
@@ -49,7 +47,7 @@ The add-in sends the content of messages you process to the AI provider you chos
 
 ## Status
 
-Test version (beta), it may contain bugs. Send feedback via [Issues](https://github.com/sturmjan/outlook-releases/issues) or at https://mailken.com.
+Test version (beta), it may contain bugs. Send feedback via [Issues](https://github.com/sturmjan/mailken/issues) or at https://mailken.com.
 
 Author: Jan Sturm · https://mailken.com
 
@@ -57,11 +55,11 @@ Author: Jan Sturm · https://mailken.com
 
 # Česky
 
-**Mailken** · https://mailken.com
+**Mailken - AI Outlook Assistant** · https://mailken.com
 
 AI doplněk pro **klasický Outlook na Windows**: shrnuje e-maily, navrhuje odpovědi, hlídá, na co čekáte odpověď, a kontroluje zprávu před odesláním. Zatím **zdarma pro testování**, bez licence a bez omezení.
 
-**[⬇ Stáhnout instalátor (Windows, 70 MB)](https://github.com/sturmjan/outlook-releases/releases/latest/download/AIOutlookAddin-Setup.exe)** · [Všechna vydání](https://github.com/sturmjan/outlook-releases/releases)
+**[⬇ Stáhnout instalátor (Windows, 70 MB)](https://github.com/sturmjan/mailken/releases/latest/download/AIOutlookAddin-Setup.exe)** · [Všechna vydání](https://github.com/sturmjan/mailken/releases)
 
 > **Windows může při spuštění zobrazit varování.** Instalátor zatím nemá placený certifikát pro podpis kódu, takže SmartScreen může napsat „Systém Windows ochránil váš počítač“. Je to očekávané. Klikněte na **Další informace** a potom na **Přesto spustit**. Kontrolní součet SHA-256 najdete u každého vydání, můžete si soubor před spuštěním ověřit.
 
@@ -102,6 +100,6 @@ Doplněk posílá obsah zpráv, které zpracováváte, vámi zvolenému poskytov
 
 ## Stav
 
-Testovací verze (beta), může obsahovat chyby. Zpětnou vazbu pošlete přes [Issues](https://github.com/sturmjan/outlook-releases/issues) nebo na https://mailken.com.
+Testovací verze (beta), může obsahovat chyby. Zpětnou vazbu pošlete přes [Issues](https://github.com/sturmjan/mailken/issues) nebo na https://mailken.com.
 
 Autor: Jan Sturm
