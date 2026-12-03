@@ -1,4 +1,8 @@
-# AI Outlook Assistant
+# Mailken
+
+**https://mailken.com**
+
+*AI Outlook Assistant*
 
 **English** · [Česky](#česky)
 
@@ -37,7 +41,7 @@ AI runs through the provider you choose in the settings: Claude, OpenAI, DeepSee
 4. Start Outlook. New AI buttons appear on the **Home** tab (AI panel, AI reply, Ask AI, ...).
 5. In the add-in settings choose an AI provider and enter its key.
 
-Uninstall: Windows Settings → Apps → AI Outlook Asistent.
+Uninstall: Windows Settings → Apps → AI Outlook Asistent (the installer still uses this name).
 
 ## Privacy
 
@@ -45,13 +49,15 @@ The add-in sends the content of messages you process to the AI provider you chos
 
 ## Status
 
-Test version (beta), it may contain bugs. Send feedback via [Issues](https://github.com/sturmjan/outlook-releases/issues).
+Test version (beta), it may contain bugs. Send feedback via [Issues](https://github.com/sturmjan/outlook-releases/issues) or at https://mailken.com.
 
-Author: Jan Sturm
+Author: Jan Sturm · https://mailken.com
 
 ---
 
 # Česky
+
+**Mailken** · https://mailken.com
 
 AI doplněk pro **klasický Outlook na Windows**: shrnuje e-maily, navrhuje odpovědi, hlídá, na co čekáte odpověď, a kontroluje zprávu před odesláním. Zatím **zdarma pro testování**, bez licence a bez omezení.
 
@@ -88,7 +94,7 @@ AI funguje přes poskytovatele, kterého si zvolíte v nastavení: Claude, OpenA
 4. Spusťte Outlook. Na kartě **Domů** přibudou tlačítka AI (AI panel, AI odpověď, Zeptat se AI, ...).
 5. V nastavení doplňku zvolte poskytovatele AI a zadejte jeho klíč.
 
-Odinstalace: Nastavení Windows → Aplikace → AI Outlook Asistent.
+Odinstalace: Nastavení Windows → Aplikace → AI Outlook Asistent (instalátor zatím používá tento název).
 
 ## Soukromí
 
@@ -96,6 +102,6 @@ Doplněk posílá obsah zpráv, které zpracováváte, vámi zvolenému poskytov
 
 ## Stav
 
-Testovací verze (beta), může obsahovat chyby. Zpětnou vazbu pošlete přes [Issues](https://github.com/sturmjan/outlook-releases/issues).
+Testovací verze (beta), může obsahovat chyby. Zpětnou vazbu pošlete přes [Issues](https://github.com/sturmjan/outlook-releases/issues) nebo na https://mailken.com.
 
 Autor: Jan Sturm
